@@ -1,0 +1,255 @@
+<main class="container mt-4">
+    <style>
+        .card-img-top {
+            width: 100%;
+            /* Asegura que la imagen ocupe todo el ancho de la tarjeta */
+            height: 500px;
+            /* Altura fija para que todas las imágenes sean iguales */
+            object-fit: contain;
+            /* Corta la imagen para que encaje sin deformarse */
+            border-radius: 8px;
+            /* Suaviza los bordes */
+        }
+
+        .jumbotron {
+            background: url('/img/banercampokids.png') no-repeat center center;
+            background-size: cover;
+            border-radius: 10px;
+            position: relative;
+            overflow: hidden;
+            height: 500px;
+
+        }
+
+        /* Overlay con degradado */
+        .overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to bottom, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.7));
+            z-index: 1;
+        }
+
+        .jumbotron .container-fluid {
+            position: relative;
+            z-index: 2;
+        }
+
+        /*boton flotante inicio*/
+        /* Estilos del botón flotante */
+        .boton-flotante {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #fe601e;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 50px;
+            box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+            display: none;
+            /* Oculto por defecto */
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s ease-in-out;
+        }
+
+        .boton-flotante:hover {
+            background-color: #e0551c;
+        }
+
+        .caracteristicas-section {
+            background-color: #b00a0a;
+            color: white;
+            padding: 60px 0;
+
+        }
+
+        /* Título */
+        .titulo-caracteristicas {
+            font-size: 2.5rem;
+            font-weight: bold;
+        }
+
+        /* Lista de características */
+        .lista-caracteristicas {
+            list-style: none;
+            padding: 0;
+            font-size: 1.3rem;
+        }
+
+        .lista-caracteristicas li {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 12px;
+        }
+
+        .lista-caracteristicas i {
+            font-size: 1.5rem;
+            color: white;
+        }
+
+
+        /* Mostrar solo en móviles */
+        @media (max-width: 768px) {
+            .boton-flotante {
+                display: flex;
+            }
+        }
+    </style>
+
+    <!-- Jumbotron -->
+    <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="img/Ringobanner.jpg" class="d-block w-100" alt="Banner 1">
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <!-- Frase Motivacional -->
+    <div class="mt-4 p-4 bg-danger text-white text-center rounded">
+        <p class="fs-5">RINGO es un alimento balanceado que cumple con los requerimientos nutricionales para perros
+            adultos de todas las razas</p>
+    </div>
+
+
+
+</main>
+
+
+<main class="container mt-4">
+   <h2 class="text-center fs-1">Nuestros productos</h2>
+   <p class="text-center fs-4">"¡Estamos emocionados de presentarte nuestros productos! Cada artículo ha sido
+        seleccionado
+        pensando en tu
+        satisfacción."</p>
+
+    <!-- Contenedor Masonry -->
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3" data-masonry='{"percentPosition": true }'>
+
+        <!-- Tarjeta 1 -->
+        <div class="col">
+            <div class="card shadow-sm">
+                <img src="img/ringo-thumb-min-1.png" class="bd-placeholder-img card-img-top" alt="Donación 1">
+                <div class="card-body">
+                    <button type="button" class="btn btn-danger btn-sm">Promoción</button>
+                    <h5 class="card-title">Alimento Adulto 25Kg</h5>
+                    <p class="card-text">Bulto 10-19 precio $ 537.50 | Precio x Kilo $21.50</p>
+                    <p class="card-text">Bulto 1-9 precio $ 562.50.00 | Precio x Kilo $22.50</p>
+                    <small class="text-muted">Valido 30 días</small>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div class="card text-center p-4 shadow">
+                            <h4 class="card-title">¿Necesitas hacer un pedido?</h4>
+                            <p class="card-text">Haz clic en el botón y comunícate con nosotros por WhatsApp.</p>
+                            <a href="https://wa.me/529934351545?text=¡Hola! necesito informacion!"
+                                class="btn btn-danger btn-lg d-flex align-items-center justify-content-center mx-auto">
+                                <i class="bi bi-whatsapp me-2"></i> Hacer Pedido
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!--Tarjeta 2-->
+        <div class="col">
+            <div class="card shadow-sm">
+                <img src="img/Ringogenerico.png" class="bd-placeholder-img card-img-top" alt="Donación 1">
+                <div class="card-body">
+                    <button type="button" class="btn btn-danger btn-sm">Promoción</button>
+                    <h5 class="card-title">Alimento Adulto 7Kg</h5>
+                    <p class="card-text">Bulto precio $ 180.00 | Precio x Kilo $25.65</p>
+                    <p class="card-text">¡Encuentra la solución perfecta para ti!"</p>
+                    <small class="text-muted">Valido 30 días</small>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div class="card text-center p-4 shadow">
+                            <h4 class="card-title">¿Necesitas hacer un pedido?</h4>
+                            <p class="card-text">Haz clic en el botón y comunícate con nosotros por WhatsApp.</p>
+                            <a href="https://wa.me/529934351545?text=¡Hola! necesito informacion!"
+                                class="btn btn-danger btn-lg d-flex align-items-center justify-content-center mx-auto">
+                                <i class="bi bi-whatsapp me-2"></i> Hacer Pedido
+                            </a>
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tarjeta 3 -->
+        <div class="col">
+            <div class="card shadow-sm">
+                <img src="img/Ringogenerico.png" class="bd-placeholder-img card-img-top" alt="Donación 1">
+                <div class="card-body">
+                    <button type="button" class="btn btn-danger btn-sm">Promoción</button>
+                    <h5 class="card-title">Alimento Adulto 4Kg</h5>
+                    <p class="card-text">Bulto precio $ 98.00 | Precio x Kilo $24.65</p>
+                    <p class="card-text">¡Encuentra la solución perfecta para ti!"</p>
+                    <small class="text-muted">Valido 30 días</small>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div class="card text-center p-4 shadow">
+                            <h4 class="card-title">¿Necesitas hacer un pedido?</h4>
+                            <p class="card-text">Haz clic en el botón y comunícate con nosotros por WhatsApp.</p>
+                            <a href="https://wa.me/529934351545?text=¡Hola! necesito informacion!"
+                                class="btn btn-danger btn-lg d-flex align-items-center justify-content-center mx-auto">
+                                <i class="bi bi-whatsapp me-2"></i> Hacer Pedido
+                            </a>
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!--seccion caracteristica-->
+
+    </div>
+    <section id="caracteristicas" class="caracteristicas-section">
+        <div class="container text-center py-5">
+            <h3 class="titulo-caracteristicas">Características del Producto</h3>
+            <p class="lead">Ringo ADULTO está elaborando con el balance ideal de vitaminas y minerales.
+
+                *Número de autorización: A-7865-503.
+            </p>
+            <div class="row justify-content-center">
+                <div class="col-md-8 text-start">
+                    <ul class="lista-caracteristicas">
+                        <li><i class="bi bi-check-circle-fill"></i>Contiene extracto de Yucca que facilita la absorción
+                            de nutrientes, además de dar como resultado heces firmes y sin
+                            olores.</li>
+                        <li><i class="bi bi-check-circle-fill"></i>Adicionado con Yucca schidigera para la reducción del
+                            olor en las heces.</li>
+                        <li><i class="bi bi-check-circle-fill"></i>Está formulado para cumplir con los requerimientos
+                            nutricionales de alimento para perros en etapa adulta de la
+                            Asociación Americana de Controladores Oficiales de Alimentos Incorporados (AAFCO; por sus
+                            siglas en inglés).</li>
+
+                    </ul>
+                    <h3 class="mt-4">Descarga nuestra ficha técnica</h3>
+                    <a href="pdf/Ringo ficha tecnica.pdf" class="btn btn-dark  btn-lg download-button" download>Descargar
+                        PDF</a>
+                </div>
+            </div>
+        </div>
+        <!-- Imagen a pantalla completa -->
+        <img src="img/caracteristica1.jpg" alt="Imagen del producto" class="imagen-producto">
+    </section>
+
+
+</main>

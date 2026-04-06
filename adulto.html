@@ -1,0 +1,272 @@
+<main class="container mt-4">
+    <style>
+        .card-img-top {
+            width: 100%;
+            /* Asegura que la imagen ocupe todo el ancho de la tarjeta */
+            height: 500px;
+            /* Altura fija para que todas las imágenes sean iguales */
+            object-fit: contain;
+            /* Corta la imagen para que encaje sin deformarse */
+            border-radius: 8px;
+            /* Suaviza los bordes */
+        }
+
+        .jumbotron {
+            background: url('/img/banercampokids.png') no-repeat center center;
+            background-size: cover;
+            border-radius: 10px;
+            position: relative;
+            overflow: hidden;
+            height: 500px;
+
+        }
+
+        /* Overlay con degradado */
+        .overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to bottom, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.7));
+            z-index: 1;
+        }
+
+        .jumbotron .container-fluid {
+            position: relative;
+            z-index: 2;
+        }
+
+        /*boton flotante inicio*/
+        /* Estilos del botón flotante */
+        .boton-flotante {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #fe601e;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 50px;
+            box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+            display: none;
+            /* Oculto por defecto */
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s ease-in-out;
+        }
+
+        .boton-flotante:hover {
+            background-color: #e0551c;
+        }
+
+        /* Mostrar solo en móviles */
+        @media (max-width: 768px) {
+            .boton-flotante {
+                display: flex;
+            }
+        }
+    </style>
+
+    <!-- Jumbotron -->
+    <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="img/Banner adulto2.jpg" class="d-block w-100" alt="Banner 1">
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <!-- Frase Motivacional -->
+    <div class="mt-4 p-4 bg-success text-white text-center rounded">
+        <p class="fs-5">"Explora nuestra variedad de alimentos para perros adultos, diseñados para satisfacer las
+            necesidades de
+            cada raza y etapa de
+            vida. Encuentra la nutrición perfecta para tu compañero canino."</p>
+    </div>
+
+
+
+</main>
+
+
+<main class="container mt-4">
+    <h2 class="text-center fs-1">Nuestros productos</h2>
+    <p class="text-center fs-4">"¡Estamos emocionados de presentarte nuestros productos! Cada artículo ha sido
+        seleccionado
+        pensando en tu
+        satisfacción."</p>
+
+    <!-- Contenedor Masonry -->
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3" data-masonry='{"percentPosition": true }'>
+
+        <!-- Tarjeta 1 -->
+        <div class="col">
+            <div class="card shadow-sm">
+                <img src="img/perrazo-adulto-20kg-480x824.png" class="bd-placeholder-img card-img-top" alt="Donación 1">
+                <div class="card-body">
+                    <button type="button" class="btn btn-danger btn-sm">Promoción</button>
+                    <h5 class="card-title">Alimento Adulto 20Kg</h5>
+                    <p class="card-text">Bulto 10-19 precio $ 565.00 | Precio x Kilo $27.00</p>
+                    <p class="card-text">Bulto 1-9 precio $ 600.00 | Precio x Kilo $30.00</p>
+                    <small class="text-muted">Valido 30 días</small>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div class="card text-center p-4 shadow">
+                            <h4 class="card-title">¿Necesitas hacer un pedido?</h4>
+                            <p class="card-text">Haz clic en el botón y comunícate con nosotros por WhatsApp.</p>
+                            <a href="https://wa.me/529934351545?text=¡Hola! necesito informacion!"
+                                class="btn btn-success btn-lg d-flex align-items-center justify-content-center mx-auto">
+                                <i class="bi bi-whatsapp me-2"></i> Hacer Pedido
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!--tARJETA 2-->
+        <div class="col">
+            <div class="card shadow-sm">
+                <img src="img/perrazo-adulto-7kg.png" class="bd-placeholder-img card-img-top" alt="Donación 1">
+                <div class="card-body">
+                    <button type="button" class="btn btn-danger btn-sm">Promoción</button>
+                    <h5 class="card-title">Alimento Adulto 7Kg</h5>
+                    <p class="card-text">Bulto precio $ 200.00 | Precio x Kilo $28.57</p>
+                    <p class="card-text">¡Encuentra la solución perfecta para ti!"</p>
+                    <small class="text-muted">Valido 30 días</small>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div class="card text-center p-4 shadow">
+                            <h4 class="card-title">¿Necesitas hacer un pedido?</h4>
+                            <p class="card-text">Haz clic en el botón y comunícate con nosotros por WhatsApp.</p>
+                            <a href="https://wa.me/529934351545?text=¡Hola! necesito informacion!"
+                                class="btn btn-success btn-lg d-flex align-items-center justify-content-center mx-auto">
+                                <i class="bi bi-whatsapp me-2"></i> Hacer Pedido
+                            </a>
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tarjeta 3 -->
+        <div class="col">
+            <div class="card shadow-sm">
+                <img src="img/perrazo-adulto-4kg.png" class="bd-placeholder-img card-img-top" alt="Donación 1">
+                <div class="card-body">
+                    <button type="button" class="btn btn-danger btn-sm">Promoción</button>
+                    <h5 class="card-title">Alimento Adulto 4Kg</h5>
+                    <p class="card-text">Bulto precio $ 140.00 | Precio x Kilo $35.00</p>
+                    <p class="card-text">¡Encuentra la solución perfecta para ti!"</p>
+                    <small class="text-muted">Valido 30 días</small>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div class="card text-center p-4 shadow">
+                            <h4 class="card-title">¿Necesitas hacer un pedido?</h4>
+                            <p class="card-text">Haz clic en el botón y comunícate con nosotros por WhatsApp.</p>
+                            <a href="https://wa.me/529934351545?text=¡Hola! necesito informacion!"
+                                class="btn btn-success btn-lg d-flex align-items-center justify-content-center mx-auto">
+                                <i class="bi bi-whatsapp me-2"></i> Hacer Pedido
+                            </a>
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--Tarjeta 4-->
+        <div class="col">
+            <div class="card shadow-sm">
+                <img src="img/perrazo-adulto-2kg.png" class="bd-placeholder-img card-img-top" alt="Donación 1">
+                <div class="card-body">
+                    <button type="button" class="btn btn-danger btn-sm">Promoción</button>
+                    <h5 class="card-title">Alimento Adulto 2Kg</h5>
+                    <p class="card-text">Bulto precio $ 75.00 | Precio x Kilo $37.50</p>
+                    <p class="card-text">¡Encuentra la solución perfecta para ti!"</p>
+                    <small class="text-muted">Valido 30 días</small>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div class="card text-center p-4 shadow">
+                            <h4 class="card-title">¿Necesitas hacer un pedido?</h4>
+                            <p class="card-text">Haz clic en el botón y comunícate con nosotros por WhatsApp.</p>
+                            <a href="https://wa.me/529934351545?text=¡Hola! necesito informacion!"
+                                class="btn btn-success btn-lg d-flex align-items-center justify-content-center mx-auto">
+                                <i class="bi bi-whatsapp me-2"></i> Hacer Pedido
+                            </a>
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--tarjeta 5-->
+        <div class="col">
+            <div class="card shadow-sm">
+                <img src="img/perrazo-adulto-2kg.png" class="bd-placeholder-img card-img-top" alt="Donación 1">
+                <div class="card-body">
+                    <button type="button" class="btn btn-danger btn-sm">Promoción</button>
+                    <h5 class="card-title">Alimento Adulto 1Kg</h5>
+                    <p class="card-text">Bolsa precio $ 38.00 </p>
+                    <p class="card-text">¡Encuentra la solución perfecta para ti!"</p>
+                    <small class="text-muted">Valido 30 días</small>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div class="card text-center p-4 shadow">
+                            <h4 class="card-title">¿Necesitas hacer un pedido?</h4>
+                            <p class="card-text">Haz clic en el botón y comunícate con nosotros por WhatsApp.</p>
+                            <a href="https://wa.me/529934351545?text=¡Hola! necesito informacion!"
+                                class="btn btn-success btn-lg d-flex align-items-center justify-content-center mx-auto">
+                                <i class="bi bi-whatsapp me-2"></i> Hacer Pedido
+                            </a>
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--tarjeta 6-->
+        <div class="col">
+            <div class="card shadow-sm">
+                <img src="img/analisis-perro-adulto-bien-min.png" class="bd-placeholder-img card-img-top"
+                    alt="Donación 1">
+                <div class="card-body">
+                    <button type="button" class="btn btn-success btn-sm">Análisis de producto</button>
+                    <h5 class="card-title">Análisis de Alimento Adulto</h5>
+                    <p class="card-text">El análisis garantizado es de 20% de proteína, 9% de grasa, 5% de fibra y 12%
+                        de humedad. Presentación: 20, 7, 4 y 2 kg.</p>
+
+                    <small class="text-muted">Valido 30 días</small>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div class="container">
+                            <div class="row">
+                                <h5 class="card-title">Formas y colores</h5>
+                                <p class="card-text">3 formas, 3 colores: hueso color café, almohada color natural y
+                                    bola color rojo.</p>
+                                <div class="col-12">
+                                    <img src="img/croquetas-perrazo-formas-e1599840050863.png" class="img-fluid"
+                                        style="height: 10vh;" alt="Imagen pequeña" />
+                                </div>
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+
+</main>

@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Perrazo</title>
+    <link rel="shortcut icon" href="img/logo fc.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/fltante.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+
+<body>
+    <div class="body-bg"></div>
+    <div class="header-nav">
+        <header class="d-flex justify-content-between align-items-center text-white py-4 px-3"
+            style="background-color: #ff8000;">
+            <div class="d-flex align-items-center">
+                <img src="img/logo fc.png" alt="Logo" class="logo-img" style="margin-right: 10px;">
+                <h1 class="m-0">Super Perrazo</h1>
+            </div>
+            <a href="tel:9934351545" class="btn btn-dark btn-lg text-white">
+                <i class="bi bi-telephone"></i> Llamar
+            </a>
+        </header>
+
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html" onclick="cargarContenido('index.html')">
+                                <i class="bi bi-house-door-fill"></i> Inicio
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#seccion1">
+                                <i class="bi bi-info-circle-fill"></i> Quienes Somos
+                            </a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                <i class="bi bi-box-seam"></i> Productos
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a class="dropdown-item" href="#" onclick="cargarContenido('adulto.html')">
+                                        <i class="fas fa-dog"></i> Adulto
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="#" onclick="cargarContenido('cachorro.html')">
+                                        <i class="fas fa-dog"></i> Cachorro
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="#" onclick="cargarContenido('ringo.html')">
+                                        <i class="fas fa-dog"></i> Ringo
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="#" onclick="cargarContenido('laika.html')">
+                                        <i class="fas fa-dog"></i> Laika
+                                    </a>
+                                </li>
+
+                                
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contacto">
+                                <i class="bi bi-envelope-fill"></i> Contacto
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="https://heyzine.com/flip-book/473e858625.html"target="_blank">
+                                <i class="fas fa-dog"></i> ver Catálogo
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </div>
+    <!-- Contenedor donde se cargará el contenido dinámico -->
+    <div class="container mt-4" id="contenido-dinamico">
+        <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="img/banner1.jpg" class="d-block w-100" alt="Banner 1">
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-4 p-4 bg-warning text-black text-center rounded">
+            <p class="fs-5">"Descubre nuestra amplia selección de productos, desde alimentos y accesorios para
+                mascotas hasta artículos para el
+                hogar y mucho más. Trabajamos con las mejores marcas para garantizar la calidad y satisfacción de
+                nuestros
+                clientes."</p>
+        </div>
+
+
+        <!--SECCION 1 QUIENES SOMOS -->
+        <section class="container py-5" id="seccion1">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <img src="img/logo3.png" class="img-fluid rounded product-img" alt="Productos Perrazo">
+                </div>
+                <div class="col-lg-6">
+                    <h1 class="fw-bold ">"Super Perrazo: Tu Distribuidor de Confianza"</h1>
+                    <p class="lead">Bienvenido a Super Perrazo, tu socio confiable en la distribución de productos al
+                        menudeo y mayoreo. Con 16 años de
+                        experiencia en el mercado, nos dedicamos a ofrecerte productos de alta calidad y un servicio
+                        excepcional."</p>
+                    <h1 class="fw-bold">"Menudeo y Mayoreo de Productos de Calidad"</h1>
+                    <P class="lead">En Super Perrazo, entendemos las necesidades de nuestros clientes, ya sean negocios
+                        que
+                        buscan
+                        abastecerse o personas
+                        que buscan productos individuales. Por eso, ofrecemos una amplia gama de productos y opciones
+                        flexibles de compra."</P>
+                </div>
+
+            </div>
+        </section>
+
+        <!--SECCION 2 CALIDAD Y CONFIANZA-->
+        <section class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="titulo-contacto">Calidad y Confianza</h2>
+                    <p class="lead">En Super Perrazo, garantizamos la mejor calidad en alimentos para tu mascota, con
+                        fórmulas equilibradas y nutrición de alto nivel.</p>
+                    <h3 class="mt-4">Descarga nuestra ficha técnica</h3>
+                    <a href="ficha_tecnica.pdf" class="btn btn-dark  btn-lg download-button" download>Descargar PDF</a>
+                </div>
+                <div class="col-lg-6">
+                    <img src="img/Recurso 1.png" class="img-fluid rounded product-img" alt="Productos Perrazo">
+                </div>
+            </div>
+        </section>
+
+        <!--SECCION 3 caracteristica -->
+
+        <section id="caracteristicas" class="caracteristicas-section">
+            <div class="container text-center py-5">
+                <h3 class="titulo-caracteristicas">Características del Producto</h3>
+                <p class="lead">Es un alimento diseñado y formulado para cubrir las necesidades nutricionales para
+                    perros de
+                    todas las razas. Hecho con
+                    fuentes de proteína de alta calidad y otros nutrientes que promueven mejor desarrollo físico, pelaje
+                    sedoso y piel sana.
+                    Perrazo está formulado para cumplir con los requerimientos nutricionales de alimento para perros, de
+                    la
+                    Asociación
+                    Americana de Controladores Oficiales de Alimentos Incorporados (AAFCO; por sus siglas en inglés).
+                </p>
+                <div class="row justify-content-center">
+                    <div class="col-md-8 text-start">
+                        <ul class="lista-caracteristicas">
+                            <li><i class="bi bi-check-circle-fill"></i>Cubre los requerimientos nutricionales con todas
+                                las
+                                vitaminas y minerales que garantizan salud y belleza de pelo y
+                                piel.</li>
+                            <li><i class="bi bi-check-circle-fill"></i>Fibras naturales a base de pulpa de remolacha que
+                                mejoran la digestión y regulación intestinal, lo que facilita la
+                                formación de heces firmes y compactas.</li>
+                            <li><i class="bi bi-check-circle-fill"></i>Fuente de proteína de pollo y cerdo de la mejor
+                                calidad.</li>
+                            <li><i class="bi bi-check-circle-fill"></i>Adicionado con Yucca schidigera para la reducción
+                                del olor en las heces.</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Agradable sabor para tu mascota</li>
+                            <li><i class="bi bi-check-circle-fill"></i>Contiene inulina como prebiótico que mejora la
+                                inmunidad y la salud.</li>
+                        </ul>
+                        <h3 class="mt-4">Descarga nuestra ficha técnica</h3>
+                        <a href="pdf/Fichatecnica.pdf" class="btn btn-dark  btn-lg download-button" download>Descargar
+                            PDF</a>
+                            
+                </div>
+            </div>
+            <!-- Imagen a pantalla completa -->
+            <img src="img/alimentos.jpg" alt="Imagen del producto" class="imagen-producto">
+        </section>
+
+        <!--secxion 4 tarjetas -->
+        <section class="container text-center py-5">
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card p-3">
+                        <i class="bi bi-cart icono-grande"></i>
+                        <h4>Venta al mayoreo</h4>
+                        <p>"Si eres un negocio en busca de un proveedor confiable, Super Perrazo es tu mejor opción.
+                            Ofrecemos precios competitivos
+                            y condiciones especiales para compras al mayoreo. ¡Contáctanos y descubre cómo podemos
+                            ayudarte
+                            a hacer crecer tu
+                            negocio!"</p>
+                            <a href="tel:9934351545" class="btn btn-dark btn-lg text-white">
+                                <i class="bi bi-telephone"></i> Llamar
+                            </a>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div class="card text-center mt-2 p-4 shadow ">
+                                        <h4 class="card-title">¿Necesitas hacer un pedido?</h4>
+                                        <p class="card-text">Haz clic en el botón y comunícate con nosotros por WhatsApp.</p>
+                                        <a href="https://wa.me/529932644074?text=¡Hola! necesito informacion!"
+                                            class="btn btn-success btn-lg d-flex align-items-center justify-content-center mx-auto">
+                                            <i class="bi bi-whatsapp me-2"></i> Hacer Pedido
+                                        </a>
+                                    </div>
+                                
+                                
+                                </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card p-3">
+                        <i class="bi bi-shop icono-grande"></i>
+                        <h4>Venta al menudeo </h4>
+                        <p>"En Super Perrazo, también nos preocupamos por nuestros clientes individuales. Visita nuestra
+                            tienda y encuentra todo lo
+                            que necesitas a precios accesibles. Nuestro personal estará encantado de ayudarte a
+                            encontrar
+                            los productos perfectos
+                            para ti y tu mascota.</p>
+                            <a href="tel:9934351545" class="btn btn-dark btn-lg text-white">
+                                <i class="bi bi-telephone"></i> Llamar
+                            </a>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div class="card text-center mt-2 p-4 shadow ">
+                                        <h4 class="card-title">¿Necesitas hacer un pedido?</h4>
+                                        <p class="card-text">Haz clic en el botón y comunícate con nosotros por WhatsApp.</p>
+                                        <a href="https://wa.me/529934351545?text=¡Hola! necesito informacion!"
+                                            class="btn btn-success btn-lg d-flex align-items-center justify-content-center mx-auto">
+                                            <i class="bi bi-whatsapp me-2"></i> Hacer Pedido
+                                        </a>
+                                    </div>
+                                
+                                
+                                </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card p-3">
+                        <i class="bi bi-truck icono-grande"></i>
+                        <h4>Envíos Rápidos</h4>
+                        <p>"Recibe tus pedidos directamente en la puerta de tu negocio. ¡Comodidad y rapidez para que te
+                            enfoques en lo que más
+                            importa!""¡Haz tu pedido ahora y recibe tus productos directamente en tu negocio!
+                            Contáctanos y
+                            descubre la comodidad de nuestro
+                            servicio de entrega a domicilio."</p>
+                            <a href="tel:9934351545" class="btn btn-dark btn-lg text-white">
+                                <i class="bi bi-telephone"></i> Llamar
+                            </a>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div class="card text-center mt-2 p-4 shadow ">
+                                        <h4 class="card-title">¿Necesitas hacer un pedido?</h4>
+                                        <p class="card-text">Haz clic en el botón y comunícate con nosotros por WhatsApp.</p>
+                                        <a href="https://wa.me/529934351545?text=¡Hola! necesito informacion!"
+                                            class="btn btn-success btn-lg d-flex align-items-center justify-content-center mx-auto">
+                                            <i class="bi bi-whatsapp me-2"></i> Hacer Pedido
+                                        </a>
+                                    </div>
+                                
+                                
+                                </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!--SECCION 5 CATALOGO-->
+    <section class="container py-5">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <img src="img/CATALOGO.jpg" class="img-fluid rounded product-img" alt="Productos Perrazo">
+            </div>
+            <div class="col-lg-6">
+                <h2 class="titulo-contacto">Catálogo</h2>
+                <p class="lead">Conoce la calidad y diversidad de nuestros productos. ¡Visita nuestro catálogo y déjate
+                    sorprender!"</p>
+                <h3 class="mt-4">Descarga nuestro catalogo</h3>
+                <a href="pdf/Catalogo.pdf" class="btn btn-dark  btn-lg download-button" download>Descargar PDF</a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!--SECCION 6 FORMULARIO DE CONTACTO -->
+
+    <section id="contacto" class="container text-center py-5">
+        <h3 class="titulo-contacto">Contacto</h3>
+        <div class="row align-items-center">
+            <!-- Columna izquierda con iconos -->
+            <div class="col-md-6 text-start datos-contacto">
+                <p><span class="icono"><i class="bi bi-telephone-fill"></i></span> Teléfono: <span>9934351545</span></p>
+                <p><span class="icono"><i class="bi bi-geo-alt-fill"></i></span> Dirección: <span>Villahermosa,
+                        Tabasco cp 86108</span></p>
+                <p><span class="icono"><i class="bi bi-envelope-fill"></i></span> Correo:
+                    <span>contacto@empresas111.com</span>
+                </p>
+            </div>
+            <!-- Columna derecha con formulario -->
+        <div class="col-md-6">
+    <form id="formulario-contacto" class="row g-3 formulario-contacto" method="POST" action="enviar.php">
+        <div class="col-md-6">
+            <label for="nombre" class="form-label">Nombre:</label>
+            <input type="text" class="form-control" id="nombre" name="nombre" required>
+        </div>
+    
+        <div class="col-md-6">
+            <label for="telefono" class="form-label">Teléfono:</label>
+            <input type="text" class="form-control" id="telefono" name="telefono" required>
+        </div>
+    
+        <div class="col-md-6">
+            <label for="email" class="form-label">Email:</label>
+            <input type="email" class="form-control" id="email" name="email" required>
+        </div>
+    
+        <div class="col-md-6">
+            <label for="motivo" class="form-label">Motivo:</label>
+            <select class="form-select" id="motivo" name="motivo" required>
+                <option value="" disabled selected>Selecciona una opción</option>
+                <option value="consulta">Consulta</option>
+                <option value="pedido">Realizar un pedido</option>
+                <option value="soporte">Soporte</option>
+                <option value="otros">Otros</option>
+            </select>
+        </div>
+    
+        <div class="col-md-12">
+            <label for="mensaje" class="form-label">Mensaje:</label>
+            <textarea class="form-control" id="mensaje" name="mensaje" required></textarea>
+        </div>
+    
+        <div class="col-md-12">
+            <button type="submit" class="btn btn-primary">Enviar</button>
+        </div>
+    </form>
+
+        </div>
+
+        </div>
+    </section>
+
+
+    <footer class="footer text-center">
+        <div class="container">
+
+            <div>
+                <p class="mb-2">Síguenos en nuestras redes sociales:</p>
+                <a href="https://www.facebook.com/profile.php?id=61574680890805" class="text-white me-3"><i class="bi bi-facebook fs-4"></i></a>
+
+            </div>
+            <p class="mb-0">Todos los derechos reservados &copy; 2025 Super Perrazo</p>
+            <p>Sitio web elaborado por
+                <a href="https://prowebsoluciones.org/" target="_blank"
+                    style="color:#dda90d; text-decoration: none; font-weight: bold;">
+                    Proweb Soluciones
+                </a>
+            </p>
+            <p>
+                <a href="img/Aviso de Privacidad de Super111 Productos y Más.pdf" target="_blank"
+                    style="color:#dda90d; text-decoration: none; font-weight: bold;"">Aviso de Privacidad</a>
+            </p>
+           
+        </div>
+    </footer>
+
+    <!-- barra mobil flotante -->
+    <div class=" floating-bar" id="floatingBar">
+                    <a href="https://wa.me/529932644074?text=¡Hola! ¡necesito informacion!"
+                        target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="tel:9934351545" target="_blank"><i class="fa fa-phone"></i></a>
+                    <a href="mailto:contacto@empresas111.com?subjet=informes" target="_blank"><i
+                            class="fa-solid fa-envelope"></i></a>
+
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="js/nav.js"></script>
+</body>
+
+</html>

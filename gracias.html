@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Gracias por tu mensaje!</title>
+    <!-- Enlace a Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Enlace a FontAwesome para iconos -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <!-- Enlace a SweetAlert2 para notificaciones elegantes -->
+    <link href="https://cdn.jsdelivr.net/npm/sweetalert2@11.3.6/dist/sweetalert2.min.css" rel="stylesheet">
+
+    <style>
+        /* Personalización del título principal */
+        h2.display-4 {
+            font-size: 5rem;
+            /* Tamaño del título */
+            font-weight: 700;
+            /* Grosor del título */
+            color: #28a745;
+            /* Color verde */
+        }
+        /* Estilo para el navbar */
+        navbar {
+        padding: 1.5rem 2rem; /* Aumenta el padding para más espacio */
+        }
+
+        #navbar-icon {
+           font-size: 3.5rem; /* Tamaño del ícono */
+           color: #fff; /* Color blanco para el ícono */
+           margin-right: 20px; /* Espacio entre el ícono y el texto */
+         }
+
+      #navbar-title {
+      font-size: 2rem; /* Tamaño del texto del título */
+      font-weight: bold; /* Hacerlo en negrita */
+     color: #fff; /* Color blanco para el texto */
+     text-transform: uppercase; /* Convertir el texto a mayúsculas */
+     }
+
+    .navbar-dark .navbar-nav .nav-link {
+     font-size: 1.2rem; /* Tamaño de las opciones en la navbar */
+     color: #fff; /* Color blanco para los links */
+    }
+
+   navbar-dark .navbar-nav .nav-link:hover {
+      color: #ffcc00; /* Color de los links al pasar el ratón */
+    }
+
+   /* Estilo del fondo */
+   .bg-primary {
+      background-color: #ff8000 !important; /* Color de fondo azul */
+   }
+
+
+        /* Personalización del texto del mensaje */
+        p.lead {
+            font-size: 3.25rem;
+            color: #555;
+            font-weight: 200;
+        }
+       /* Personalización de la fecha y hora */
+        #fecha-hora-titulo {
+             font-size: 2rem; /* Tamaño mayor para el texto "Fecha y Hora" */
+             font-weight: bold; /* Hacer negrita */
+             color:#ff8000; /* Cambiar color si deseas (puedes usar cualquier color) */
+        }
+
+        #fecha-hora {
+            font-size: 2rem; /* Tamaño más grande para la fecha y hora */
+            font-weight: bold; /* Negrita */
+            color: #28a745; /* Color verde para la fecha y hora */
+        }
+
+        /* Personalización del botón */
+        .btn-primary {
+            font-size: 1.1rem;
+            padding: 12px 30px;
+            background-color: #007bff;
+            /* Color de fondo del botón */
+            border-color: #007bff;
+            /* Color del borde */
+        }
+
+        /* Personalización del Footer */
+        footer {
+            background-color: #343a40;
+            /* Color de fondo oscuro */
+            color: #fff;
+            /* Color del texto en el footer */
+            padding: 20px;
+            bottom: 0;
+            width: 100%;
+            height: 30vh;
+            text-align: center;
+        }
+
+        /* Iconos en el footer */
+        footer .fab {
+            font-size: 1.5rem;
+            /* Tamaño de los iconos */
+            color: #fff;
+            /* Color de los iconos */
+            margin: 0 15px;
+        }
+
+        /* Hover de los iconos en el footer */
+        footer .fab:hover {
+            color: #007bff;
+            /* Color cuando el icono se pasa por encima */
+        }
+    </style>
+</head>
+
+<body class="bg-light">
+    <!-- Barra de navegación -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <a class="navbar-brand" href="index.html">
+        <i class="fas fa-dog" id="navbar-icon"></i> <span id="navbar-title">Super Perrazo</span>
+    </a>
+</nav>
+
+
+    <!-- Sección principal con mensaje de agradecimiento -->
+    <div class="container my-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-8 text-center">
+                <!-- Título y mensaje -->
+                <h2 class="display-4">¡Muchas gracias por tu mensaje!</h2>
+                <p class="lead">Tu mensaje ha sido enviado correctamente. Nos pondremos en contacto contigo pronto.</p>
+                <!-- Mostrar fecha y hora del sistema -->
+            <p class="text-muted">
+                <strong id="fecha-hora-titulo">Fecha y Hora:</strong> <span id="fecha-hora"></span>
+            </p>
+
+                <!-- Botón de redirección al Index -->
+                <a href="index.html" class="btn btn-primary btn-lg mt-4">
+                    <i class="fas fa-home"></i> Volver al Inicio
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p class="fs-4 mt-4">&copy; 2025 Super Perrazo. Todos los derechos reservados.</p>
+        <p class="fs-4">
+         
+            <p>Sitio web elaborado por
+                <a href="https://prowebsoluciones.org/" target="_blank"
+                    style="color:#dda90d; text-decoration: none; font-weight: bold;">
+                    Proweb Soluciones
+                </a>
+            </p>
+            <p>
+                <a href="img/Aviso de Privacidad de Super111 Productos y Más.pdf" target="_blank"
+                    style="color:#dda90d; text-decoration: none; font-weight: bold;"">Aviso de Privacidad</a>
+                        </p>
+            <a href="https://www.facebook.com/profile.php?id=61574680890805" target="_blank" class="fab fa-facebook-f"></a>
+         
+        </p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.3.6/dist/sweetalert2.all.min.js"></script>
+
+    <!-- Script para mostrar la fecha y hora del sistema -->
+    <script>
+        function obtenerFechaHora() {
+            const fecha = new Date();
+            const opciones = {
+                year: 'numeric',
+                month: 'long',
+                day: 'numeric',
+                hour: 'numeric',
+                minute: 'numeric',
+                second: 'numeric',
+                hour12: true
+            };
+            document.getElementById('fecha-hora').innerText = fecha.toLocaleString('es-ES', opciones);
+        }
+
+        obtenerFechaHora(); // Llamada para mostrar la fecha y hora al cargar la página
+    </script>
+
+</body>
+
+</html>
